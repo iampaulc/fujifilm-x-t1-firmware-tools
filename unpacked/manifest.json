@@ -1,0 +1,30 @@
+{
+  "model": "X-T1",
+  "slug": "x-t1",
+  "processor": "Unknown",
+  "file": "FWUP0005.DAT",
+  "version": "5.82",
+  "kind": 4,
+  "status": "CFW-FULL",
+  "sha256": "4cf56ba6abb4298a844422c016289228bb0acce0a2ae2c6755c05fffb38e92db",
+  "streams": [
+    {
+      "file": "stream_00_0x16025c.bin",
+      "offsetHex": "0x16025c",
+      "wordBits": 32,
+      "baseHex": "0x780400",
+      "entryHex": "0x86f3b4",
+      "gzName": "stream_00_0x16025c.c.gz",
+      "funcs": 1
+    },
+    {
+      "file": "stream_01_0x38025c.bin",
+      "offsetHex": "0x38025c",
+      "wordBits": 32,
+      "baseHex": "0xeff120",
+      "entryHex": "0x10bb158",
+      "gzName": "stream_01_0x38025c.c.gz",
+      "funcs": 1
+    }
+  ]
+}
